@@ -61,7 +61,7 @@ flowchart TD
 
 | Boundary | Engineering Guarantee |
 | :--- | :--- |
-| **Network Isolation** | Zero outbound HTTP requests, telemetry beacons, crash uploads, or account check-ins. |
+| **Network Isolation** | Conversions, previews, and local tools execute 100% offline with zero uploads, telemetry, crash reports, or tracking cookies. Optional automatic update checks (toggleable in Settings) only perform read-only HTTPS GET requests to allowlisted GitHub Releases hosts and verify `SHA256SUMS.txt` before opening downloads. |
 | **Process Safety** | External local command-line runtimes execute strictly via structured argument arrays without shell command interpolation. |
 | **Temporary Isolation** | Intermediate staging files are isolated per job and cleaned up automatically upon completion or cancellation. |
 | **Minimal macOS Scope** | Drag-state detection operates strictly to position and activate the floating overlay during active Finder file drags—never logging keystrokes, passwords, or screen contents. |

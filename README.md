@@ -1,6 +1,6 @@
 # Fluxora™
 
-**Private, offline file conversion and desktop automation for macOS 13+.** Convert 266 file format pairs locally from the desktop batch studio, Finder drag overlay, or Finder Quick Action — with zero cloud uploads, zero accounts, and zero telemetry.
+**Private, offline file conversion and desktop automation for macOS 13+.** Convert 266 file format pairs locally from the Liquid Glass desktop workspace, Finder drag overlay, or Finder Quick Action — with zero cloud uploads, zero accounts, and zero telemetry.
 
 [![Website](https://img.shields.io/badge/Website-fluxora.live-F28A32?style=flat-square)](https://fluxora.live/)
 [![Official Release](https://img.shields.io/github/v/release/SahilMore06/Fluxora?label=Official%20Release&style=flat-square&color=16A34A)](https://github.com/SahilMore06/Fluxora/releases/latest)
@@ -28,9 +28,10 @@
 
 | Everyday File Workflow Friction | How Fluxora Handles It |
 | :--- | :--- |
-| **Sensitive Files Leaving Your Mac** | Every conversion, compression, and metadata cleanup executes 100% locally on your Mac with zero cloud uploads, accounts, or telemetry ([Privacy Policy](PRIVACY.md)). |
-| **Upload Limits & Subscription Walls** | Fast, unlimited offline batch processing on Apple Silicon and Intel Macs. |
-| **Context Switching Between Utilities** | Convert, shrink, crop, split, merge, scrub EXIF/GPS metadata, or trigger macOS native actions right from Finder or the desktop studio. |
+| **Sensitive Files Leaving Your Mac** | Every conversion, preview, compression, and metadata cleanup executes 100% locally on your Mac with zero cloud uploads, accounts, or telemetry ([Privacy Policy](PRIVACY.md)). |
+| **Upload Limits & Subscription Walls** | Fast, unlimited offline batch processing on Apple Silicon and Intel Macs in a compact `56 MB` native bundle. |
+| **Context Switching Between Utilities** | Convert, inspect before/after quality with 2.5× loupe, shrink, crop, split, merge, scrub EXIF/GPS metadata, or trigger macOS native actions right from Finder or the Liquid Glass workspace. |
+| **Staying Current Safely** | Optional in-app update notifications check public GitHub Releases and cryptographically verify `Fluxora.dmg` against `SHA256SUMS.txt` before opening the installer (toggleable in Settings). |
 | **Accidental File Overwrites** | Source files stay untouched by default; outputs write cleanly beside originals with incremental numbering (`report (1).pdf`). |
 
 ---
@@ -41,7 +42,7 @@ Download official, SHA-256 verified macOS releases exclusively from [fluxora.liv
 
 | Package | Official Download | Platform | Verification |
 | :--- | :--- | :--- | :--- |
-| **macOS Disk Image** | [Download `Fluxora.dmg`](https://github.com/SahilMore06/Fluxora/releases/latest/download/Fluxora.dmg) | macOS 13+ | Drag `Fluxora.app` into `Applications` |
+| **macOS Disk Image** | [Download `Fluxora.dmg`](https://github.com/SahilMore06/Fluxora/releases/latest/download/Fluxora.dmg) | macOS 13+ | Open `Fluxora.dmg` and drag `Fluxora.app` into `Applications` |
 | **Standalone Archive** | [Download `Fluxora.app.zip`](https://github.com/SahilMore06/Fluxora/releases/latest/download/Fluxora.app.zip) | macOS 13+ | Extract and move `Fluxora.app` to `/Applications` |
 | **Integrity Checksums** | [View `SHA256SUMS.txt` & Release Notes](https://github.com/SahilMore06/Fluxora/releases/latest) | All builds | Verify via `shasum -a 256 -c SHA256SUMS.txt` |
 
@@ -54,16 +55,17 @@ Download official, SHA-256 verified macOS releases exclusively from [fluxora.liv
 1. Open `Fluxora.dmg` and drag `Fluxora.app` onto the `Applications` shortcut.
 2. Verify the download checksum against `SHA256SUMS.txt` from the official release page.
 3. On first launch, if macOS Gatekeeper prompts for a direct download, right-click `Fluxora.app` and click **Open** (or run `xattr -cr /Applications/Fluxora.app`).
-4. Complete the starter onboarding tour and review the offline [Privacy Policy](PRIVACY.md) and [Terms & Conditions](TERMS.md).
-5. Optional local Homebrew runtimes (`ffmpeg`, `imagemagick`, `pandoc`, `poppler`, `ghostscript`, `sevenzip`, `libreoffice`) can be installed on your Mac to unlock extended video, audio, and office pipelines.
+4. Review and accept the bundled [Privacy Policy](PRIVACY.md) and [Terms & Conditions](TERMS.md).
+5. Starting in `v1.2.0`, Fluxora automatically notifies you when newer verified releases are published (toggleable anytime in **Settings → General → Software updates**).
+6. Optional local Homebrew runtimes (`ffmpeg`, `imagemagick`, `pandoc`, `poppler`, `ghostscript`, `sevenzip`, `libreoffice`) can be checked and verified in **Settings → Engines**.
 
 ---
 
-## Desktop Studio & Instant Finder Overlay
+## Liquid Glass Workspace & Instant Finder Overlay
 
-### Batch Queue & Precision Controls
+### Responsive Batch Queue & File Inspector
 
-Drop individual files or nested folders into the desktop studio to assign per-file or bulk output formats, adjust quality/CRF/resolution/bitrate/DPI settings, and execute conversions concurrently offline.
+Drop individual files or nested folders into the Liquid Glass workspace (`Glass`, `Studio`, and `Compact` layouts) to assign per-file or bulk output formats, inspect live before/after quality with the interactive split comparison and 2.5× loupe, adjust quality/CRF/resolution/bitrate/DPI settings, and execute conversions concurrently offline.
 
 ![Fluxora desktop conversion queue in light mode](docs/assets/main_window_light.png)
 
@@ -105,8 +107,8 @@ Fluxora separates user interaction, format compatibility routing, and isolated o
 
 ```mermaid
 flowchart LR
-    A["User Surfaces<br/>(Desktop Batch Studio · Finder Overlay · Quick Action)"] --> B["Smart Format Router<br/>(266 Pairs · Compatibility Filter)"]
-    B --> C["Parallel Offline Job Engine<br/>(Isolated Local Workers · Zero Network)"]
+    A["User Surfaces<br/>(Liquid Glass Workspace · Finder Overlay · Quick Action)"] --> B["Smart Format Router<br/>(266 Pairs · Compatibility Filter)"]
+    B --> C["Parallel Offline Job Engine<br/>(Isolated Local Workers · Zero Uploads)"]
     C --> D["Local Processing Pipelines<br/>(Images · Video · Audio · PDF · Office · Archives)"]
     D --> E["Non-Destructive Local Output<br/>(Auto-Numbered Files · History · macOS Actions)"]
 ```
@@ -117,6 +119,6 @@ flowchart LR
 
 - **Copyright Claim:** Copyright © 2026 **Fluxora / SahilMore06**. All rights reserved worldwide.
 - **Proprietary License:** Official Fluxora macOS binaries are licensed free of charge for personal and internal commercial **end-user use only** under the [Fluxora Proprietary Software License](LICENSE).
-- **Protected Assets & Anti-Cloning Notice:** The **Fluxora™** brand name, emblems, interface designs (including the desktop studio and Finder overlay interaction model), showcase media, documentation, and underlying proprietary codebase are protected under copyright and intellectual property law. Copying, cloning, decompiling, rebranding, or redistributing Fluxora or derivative works without written permission is strictly prohibited (see [COPYRIGHT.md](COPYRIGHT.md) and [NOTICE](NOTICE)).
+- **Protected Assets & Anti-Cloning Notice:** The **Fluxora™** brand name, emblems, interface designs (including the Liquid Glass workspace and Finder overlay interaction model), showcase media, documentation, and underlying proprietary codebase are protected under copyright and intellectual property law. Copying, cloning, decompiling, rebranding, or redistributing Fluxora or derivative works without written permission is strictly prohibited (see [COPYRIGHT.md](COPYRIGHT.md) and [NOTICE](NOTICE)).
 - **Third-Party Compliance:** Attributions and upstream license notices for open-source libraries and optional local tools are documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - **Security & Privacy:** Report vulnerabilities privately via [GitHub Security Advisories](https://github.com/SahilMore06/Fluxora/security/advisories/new) ([Security Policy](SECURITY.md) · [Privacy Policy](PRIVACY.md) · [Terms](TERMS.md)).

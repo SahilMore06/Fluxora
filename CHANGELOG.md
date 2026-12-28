@@ -1,35 +1,52 @@
 # Changelog
 
-All notable product releases of Fluxora are documented in this file. Download official macOS packages from [GitHub Releases](https://github.com/SahilMore06/Fluxora/releases/latest) or [fluxora.live](https://fluxora.live/).
+All notable changes to Fluxora are documented in this file.
+
+## [1.2.0] - 2026-12-28
+
+### Added
+- Redesigned native macOS Liquid Glass conversion workspace (`Glass`, `Studio`, and `Compact` layouts) with vibrancy sidebar (`NSVisualEffectView`), live file inspector, interactive before/after split comparison with 2.5× loupe, pointer-responsive 3D photo depth, and full keyboard navigation.
+- Automatic in-app update notification system (`filetool/core/updater.py`, `filetool/ui/update_dialog.py`) checking public GitHub Releases in the background (with Settings toggle, manual check from Settings & Menu Bar, Skip/Later controls, HTTPS host allowlist, and automatic SHA-256 verification against `SHA256SUMS.txt` before opening the downloaded DMG).
+- Built-in PDF to Word exporter (`pypdf` + `python-docx`) for text and images, removing `pdf2docx`/`pymupdf` from the packaged macOS bundle and using the native macOS HEIC codec instead of `pillow-heif`.
+- Automated bundle integrity & dependency verification (`scripts/release_checks.py`) validating embedded notices, Info.plist metadata, module allowlists, codesigning, and broken external CLI detection.
+
+### Changed
+- Streamlined first-launch flow to a single Privacy Policy & Terms consent screen (`v1.1` legal disclosure covering optional verified GitHub update checks).
+- Switched desktop runtime dependency to `PySide6-Essentials` and updated `THIRD_PARTY_NOTICES.md` with zero strong-copyleft Python packages in the macOS bundle.
 
 ## [1.1.1] - 2026-11-14
 
 ### Added
-- Native macOS Drag-to-Applications `.dmg` installer featuring an `Applications` shortcut and HiDPI (`1x`/`2x`) visual background.
-- Signed release checksum verification (`SHA256SUMS.txt`) alongside `Fluxora.dmg` and `Fluxora.app.zip`.
+- Multi-arch headless CLI container image (`ghcr.io/sahilmore06/fluxora` for `linux/amd64` and `linux/arm64`) published to GitHub Packages via `Dockerfile` and `.github/workflows/packages.yml`.
+- Native macOS Drag-to-Applications `.dmg` installer (`dmgbuild`) featuring an `Applications` folder shortcut (`/Applications` symlink) and a custom HiDPI (`1x`/`2x`) installer background.
 
 ### Changed
-- Unified application identity, macOS packaging, and launch showcase under **Fluxora – Offline File Conversion & Productivity Suite** (`fluxora.live`).
-- Upgraded visual showcases to crisp `1920x1080` animated WebP previews.
+- Rebranded application identity, repository, macOS `.app`/`.dmg` packaging, and launch showcase to **Fluxora – Intelligent File Conversion & Productivity Suite** (`github.com/SahilMore06/Fluxora`).
+- Upgraded GitHub README showcase to crisp native `1920x1080` inline Animated WebP (removing downloadable `.mp4`/`.gif` showcase links from the repository).
 
 ### Fixed
-- Improved starter onboarding animation stability when macOS Reduce Motion is active.
+- Stabilized `test_onboarding_starter_animation_haptic_sandbox_and_consent` on macOS CI runners with Accessibility Reduce Motion active.
+- Corrected `MacDragMonitor` idle polling documentation to `20 Hz` (`INTERVAL_IDLE_MS = 50`).
 
 ## [1.1.0] - 2026-11-14
 
 ### Added
-- Interactive first-boot starter tour with local conversion engine diagnostics and haptic preview sandbox.
-- Offline in-app Privacy Policy and Terms consent flow with anytime replay from Settings.
-- Force Touch trackpad haptics and subtle audio feedback cues on supported MacBooks.
-- Redesigned Light and Dark themes meeting WCAG AA contrast with 4 accent presets (`Amber`, `Ocean`, `Emerald`, `Graphite`) and an animated menu-bar status popover.
+- Animated first-boot starter sequence (`OnboardingWindow`, `_StarterInstallCanvas`) with local engine verification and spring recoil feedback.
+- Interactive Force Touch drag-wheel sandbox (`_HapticWheelSandbox`) with live `Shift`, `Command`, and `Control` modifier switching and Light/Dark preset preview.
+- Bundled offline Legal Consent flow ([PRIVACY.md](PRIVACY.md), [TERMS.md](TERMS.md), `filetool/core/legal.py`) triggered automatically on first launch (`--intro`, `--reset-onboarding` CLI flags, plus Settings replay card).
+- Force Touch trackpad haptics (`NSHapticFeedbackManager` `generic`, `alignment`, `level_change`) and optional system sound cues (`NSSound`, disabled under `offscreen` Qt).
+- Redesigned Light and Dark token palette meeting WCAG AA contrast (`filetool/ui/styles.py`), radial emblem artwork, and animated menu-bar status popover (`tray_popover.py`).
+- GitHub Community Health documentation (`SECURITY.md`, `CODE_OF_CONDUCT.md`, pull request template) and automated GitHub Actions macOS `.dmg` / `.app.zip` release workflow.
 
 ### Fixed
-- Settings validation for duplicate modifier keys and missing custom output directories.
+- Settings validation for duplicate modifier keys and unverified custom output directory paths.
+- Compressed documentation showcase PNG assets without quality degradation.
+- GitHub Actions CI workflow installing `--cask libreoffice` with `QT_QPA_PLATFORM=offscreen` so all 162 tests pass cleanly on macOS runners.
 
 ## [1.0.0] - 2026-10-19
 
 ### Added
-- Floating Finder drag overlay (`Shift` Convert, `Command` Quick Tools, `Control` macOS Actions).
-- Desktop batch conversion studio with parallel job execution, History panel, Settings persistence, and granular encoding presets.
-- 266 local conversion pairs across 47 input formats and 39 outputs spanning Images, Audio, Video, Documents, Spreadsheets, Archives, PDF, Slides, and Subtitles.
-- macOS Finder Quick Action (`Convert with Fluxora`) and native `.app` / `.dmg` packaging.
+- Cursor-tracking radial drag wheel for Finder (`Shift` Convert, `Command` Quick Tools, `Control` macOS Actions) without Accessibility permissions.
+- PySide6 batch conversion window with `QThreadPool` runner, History panel, Settings persistence, and encoding options.
+- 266 conversion pairs across 47 input formats and 39 outputs through Pillow, FFmpeg, ImageMagick, Ghostscript, Pandoc, LibreOffice, and 7-Zip.
+- Full CLI interface (`fluxora` / `filetool`), macOS Finder Quick Action installer, and PyInstaller `.app` / `.dmg` build script.
