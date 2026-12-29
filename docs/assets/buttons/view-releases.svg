@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="56" viewBox="0 0 224 56" role="img" aria-label="VIEW ALL RELEASES">
+  <rect x="1" y="1" width="222" height="54" rx="12" fill="#161B26" stroke="#475569" stroke-width="1.5"/>
+  <text x="112.0" y="25" text-anchor="middle" fill="#F8FAFC" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="0.4">VIEW ALL RELEASES</text>
+  <text x="112.0" y="42" text-anchor="middle" fill="#94A3B8" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="500">v1.3.2 · SHA-256</text>
+</svg>
