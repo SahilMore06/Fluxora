@@ -1,24 +1,23 @@
-FLUXORA™ PROPRIETARY SOFTWARE LICENSE AGREEMENT
+FLUXORA PROPRIETARY SOFTWARE LICENSE AGREEMENT
 Copyright (c) 2026 Fluxora / SahilMore06. All Rights Reserved.
 
 NOTICE: THIS SOFTWARE IS PROPRIETARY AND PROTECTED BY COPYRIGHT AND
 INTELLECTUAL PROPERTY LAWS. IT IS NOT OPEN-SOURCE SOFTWARE.
 
 1. Ownership & Copyright Claim
-   Fluxora™ ("Software"), including its compiled application bundles, user
-   interface designs, interaction architecture, brand identity, artwork,
-   showcase visuals, documentation, and underlying private source code, is
-   the exclusive proprietary intellectual property of SahilMore06 / Fluxora
-   ("Licensor"). All title, ownership rights, and intellectual property rights
-   remain solely with the Licensor.
+   Fluxora ("Software"), including its compiled application bundles, user
+   interface designs, interaction architecture, visual assets, documentation,
+   and underlying private source code, is the exclusive proprietary
+   intellectual property of SahilMore06 / Fluxora ("Licensor"). All title,
+   ownership rights, and copyright remain solely with the Licensor.
 
 2. Limited End-User License Grant
    Subject to full compliance with this Agreement, Licensor grants you a
    limited, non-exclusive, non-transferable, non-sublicensable, revocable
    license to download, install, and run official unmodified compiled releases
-   of Fluxora™ obtained exclusively from https://fluxora.live or
-   https://github.com/SahilMore06/Fluxora/releases on macOS devices you own
-   or control for personal or internal business file conversion workflows.
+   of Fluxora obtained exclusively from https://fluxora.live or
+   https://github.com/SahilMore06/Fluxora/releases on devices you own or
+   control for personal or internal business file conversion workflows.
 
 3. Strict Prohibitions (Anti-Cloning & Anti-Redistribution)
    Except to the narrow extent expressly permitted by applicable mandatory law
@@ -33,15 +32,10 @@ INTELLECTUAL PROPERTY LAWS. IT IS NOT OPEN-SOURCE SOFTWARE.
    (c) Sell, rent, lease, sublicense, repackage, rebrand, white-label, or
        redistribute the Software or its installers on third-party sites or
        app stores without prior written authorization from Licensor;
-   (d) Remove, obscure, or alter any copyright, trademark (Fluxora™), license,
-       or attribution notice displayed in the Software or documentation.
+   (d) Remove, obscure, or alter any copyright, license, or attribution notice
+       displayed in the Software or documentation.
 
-4. Trademarks & Brand Identity
-   "Fluxora", "Fluxora™", the Fluxora emblem, and associated brand artwork are
-   claimed trademarks and trade dress of SahilMore06 / Fluxora. No license or
-   right to use any trademark or branding is granted by this Agreement.
-
-5. Third-Party Open-Source Components
+4. Third-Party Open-Source Components
    The Software interoperates with and/or links against third-party open-source
    libraries and optional user-installed local CLI tools. Those third-party
    components remain governed strictly by their respective licenses as
@@ -49,16 +43,16 @@ INTELLECTUAL PROPERTY LAWS. IT IS NOT OPEN-SOURCE SOFTWARE.
    rights granted to you under any applicable LGPL or permissive third-party
    license with respect to those third-party components.
 
-6. Enforcement & Termination
+5. Enforcement & Termination
    Any violation of this Agreement automatically terminates your license to use
    the Software. Unauthorized copying, cloning, or redistribution is subject to
    copyright takedown enforcement (including DMCA and international copyright
    treaties) and legal remedies.
 
-7. Disclaimer of Warranty & Limitation of Liability
+6. Disclaimer of Warranty & Limitation of Liability
    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
    FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
-   THE LICENSOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+   THE LICENSOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
    LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE
    USE OR OTHER DEALINGS IN THE SOFTWARE.

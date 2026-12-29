@@ -1,6 +1,6 @@
 # Changelog
 
-All notable official releases of **Fluxora™** are documented here. Download verified macOS and Windows binaries from [GitHub Releases](https://github.com/SahilMore06/Fluxora/releases/latest) or [fluxora.live](https://fluxora.live/).
+All notable official releases of **Fluxora** are documented here. Download verified macOS and Windows binaries from [GitHub Releases](https://github.com/SahilMore06/Fluxora/releases/latest) or [fluxora.live](https://fluxora.live/).
 
 ## [1.2.0] - 2026-12-29
 
@@ -12,7 +12,7 @@ All notable official releases of **Fluxora™** are documented here. Download ve
 
 ## [1.1.1] - 2026-11-14
 
-- Rebranded official releases and website to **Fluxora™** (`fluxora.live`) with drag-to-Applications DMG installer.
+- Rebranded official releases and website to **Fluxora** (`fluxora.live`) with drag-to-Applications DMG installer.
 
 ## [1.1.0] - 2026-11-14
 

@@ -1,4 +1,4 @@
-# Fluxora™
+# Fluxora
 
 **Private, offline file conversion and desktop automation for macOS 13+ and Windows 10/11 (x64).** Convert 266 file format pairs locally from the Liquid Glass desktop workspace, CLI, or Finder / Windows Explorer drag overlay — with zero cloud uploads, zero accounts, and zero telemetry.
 
@@ -13,7 +13,7 @@
 [Website](https://fluxora.live/) · [Showcase](#product-showcase) · [Download](#download-and-installation) · [Capabilities](#supported-formats) · [System Overview](ARCHITECTURE.md) · [License & Copyright](#copyright-licensing--intellectual-property) · [Privacy](PRIVACY.md) · [Changelog](CHANGELOG.md) · [Report a Bug](https://github.com/SahilMore06/Fluxora/issues/new/choose)
 
 > **Official Public Release Hub & Intellectual Property Notice**
-> This repository is the official public distribution hub, documentation portal, and issue tracker for **Fluxora™** (`https://fluxora.live`). **Fluxora™ is proprietary software** (`Copyright © 2026 Fluxora / SahilMore06. All Rights Reserved.`). Source code is maintained privately and is **not** licensed for copying, cloning, reverse engineering, or redistribution. See [LICENSE](LICENSE) and [COPYRIGHT.md](COPYRIGHT.md) for full legal terms.
+> This repository is the official public distribution hub, documentation portal, and issue tracker for **Fluxora** (`https://fluxora.live`). **Fluxora is proprietary software** (`Copyright © 2026 Fluxora / SahilMore06. All Rights Reserved.`). Source code is maintained privately and is **not** licensed for copying, cloning, reverse engineering, or redistribution. See [LICENSE](LICENSE) and [COPYRIGHT.md](COPYRIGHT.md) for full legal terms.
 
 ---
 
@@ -119,7 +119,7 @@ Fluxora supports **266 verified offline conversion pairs** across **47 input ext
 
 ## Copyright, Licensing & Intellectual Property
 
-- **License:** Fluxora™ is **proprietary software** licensed free of charge for personal and internal commercial end-user use under the [Fluxora Proprietary Software License](LICENSE).
-- **Copyright Claim:** `Copyright © 2026 Fluxora / SahilMore06. All Rights Reserved.` The Fluxora™ name, logo, Liquid Glass UI designs, installers, showcase media, documentation, and underlying proprietary codebase are protected under copyright and intellectual property law. Copying, cloning, decompiling, rebranding, or redistributing Fluxora or derivative works without written permission is strictly prohibited (see [COPYRIGHT.md](COPYRIGHT.md) and [NOTICE](NOTICE)).
+- **License:** Fluxora is **proprietary software** licensed free of charge for personal and internal commercial end-user use under the [Fluxora Proprietary Software License](LICENSE).
+- **Copyright Claim:** `Copyright © 2026 Fluxora / SahilMore06. All Rights Reserved.` The Fluxora name, logo, Liquid Glass UI designs, installers, showcase media, documentation, and underlying proprietary codebase are protected under copyright and intellectual property law. Copying, cloning, decompiling, rebranding, or redistributing Fluxora or derivative works without written permission is strictly prohibited (see [COPYRIGHT.md](COPYRIGHT.md) and [NOTICE](NOTICE)).
 - **Third-Party Compliance:** Attributions and upstream license notices for open-source libraries and optional local tools are documented in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - **Security & Privacy:** Report vulnerabilities privately via [GitHub Security Advisories](https://github.com/SahilMore06/Fluxora/security/advisories/new) ([Security Policy](SECURITY.md) · [Privacy Policy](PRIVACY.md) · [Terms](TERMS.md)).

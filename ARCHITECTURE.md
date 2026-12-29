@@ -1,4 +1,4 @@
-# Fluxora™ — High-Level Product Architecture
+# Fluxora — High-Level Product Architecture
 
 > **Proprietary Notice:** Copyright © 2026 Fluxora / SahilMore06. All Rights Reserved. This document provides a **conceptual system overview** for end users, enterprise security reviewers, and technology evaluators. Proprietary source code, internal algorithms, and packaging pipelines are maintained privately and are protected under [LICENSE](LICENSE) and [COPYRIGHT.md](COPYRIGHT.md).
 

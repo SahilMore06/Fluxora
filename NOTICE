@@ -1,20 +1,20 @@
-Fluxora™ — Offline File Conversion & Productivity Suite
+Fluxora — Offline File Conversion & Productivity Suite
 Copyright (c) 2026 Fluxora / SahilMore06. All Rights Reserved.
 
-OFFICIAL LEGAL & INTELLECTUAL PROPERTY NOTICE
+OFFICIAL LEGAL & COPYRIGHT NOTICE
 
 1. Proprietary Software Status:
-   Fluxora™ is proprietary software licensed for end-user use under the terms
+   Fluxora is proprietary software licensed for end-user use under the terms
    of the LICENSE file in this repository. Source code is closed and maintained
    in a private repository. No rights to copy, clone, decompile, rebrand, or
    redistribute the software or its assets are granted.
 
 2. Official Distribution Verification:
-   Authentic macOS binaries are distributed exclusively via:
+   Authentic binaries are distributed exclusively via:
    - https://fluxora.live
    - https://github.com/SahilMore06/Fluxora/releases
 
 3. Third-Party Notices:
    Third-party open-source components and optional local CLI tools referenced
-   or dynamically linked by Fluxora™ remain subject to their respective
+   or dynamically linked by Fluxora remain subject to their respective
    licenses. See THIRD_PARTY_NOTICES.md for the complete attribution list.
