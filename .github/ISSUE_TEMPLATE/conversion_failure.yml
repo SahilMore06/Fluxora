@@ -1,0 +1,69 @@
+name: Conversion Failure
+description: Report a specific file conversion or Quick Tool operation that failed or produced broken output.
+title: "[Conversion]: "
+labels: ["bug", "conversion"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Privacy Warning:** Never attach confidential, personal, or copyrighted documents. Describe the file characteristics or use a synthetic sample file.
+  - type: input
+    id: version
+    attributes:
+      label: Fluxora Version
+      placeholder: "e.g. v1.3.2"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - macOS 13+
+        - Windows 10 / 11 (x64)
+        - Android
+        - iPhone / iPad (Safari PWA)
+        - Desktop Browser
+    validations:
+      required: true
+  - type: input
+    id: input_ext
+    attributes:
+      label: Input Format & Approximate Size
+      placeholder: "e.g. .heic (4.2 MB), .mov (340 MB), .pdf (18 pages)"
+    validations:
+      required: true
+  - type: input
+    id: output_ext
+    attributes:
+      label: Target Output Format or Tool Name
+      placeholder: "e.g. .webp, .mp4, Compress PDF, Reduce ZIP"
+    validations:
+      required: true
+  - type: textarea
+    id: error_output
+    attributes:
+      label: Exact Error Message
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: engines
+    attributes:
+      label: Local Engines Status (Desktop Only)
+      description: Paste status from Settings -> Engines or `fluxora --check-deps`.
+      placeholder: "e.g. ffmpeg: installed, magick: installed, soffice: missing"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction Steps & Options Used
+      placeholder: "Quality slider, DPI, CRF, resolution, or CLI flags used."
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy_confirm
+    attributes:
+      label: Privacy Check
+      options:
+        - label: I confirm no confidential or personal files are attached to this issue.
+          required: true

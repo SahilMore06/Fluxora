@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Official Website & Downloads
+    url: https://fluxora.live/#download
+    about: Download verified Fluxora v1.3.2 installers for macOS, Windows, and Android.
+  - name: Open Fluxora Web App (Browser & iPhone/iPad)
+    url: https://fluxora.live/app
+    about: Run local offline conversions and PDF tools directly in your browser.
+  - name: Supported Formats & Troubleshooting
+    url: https://github.com/SahilMore06/Fluxora/blob/master/docs/troubleshooting/README.md
+    about: Check common fixes for Gatekeeper, SmartScreen, Drag Wheel, and optional local engines.
+  - name: Security Vulnerability (Private Report)
+    url: https://github.com/SahilMore06/Fluxora/security/advisories/new
+    about: Report security or installer integrity concerns privately — never in a public issue.

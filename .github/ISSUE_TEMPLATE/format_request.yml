@@ -1,0 +1,42 @@
+name: New File Format Request
+description: Request support for a new input format, output format, or conversion pair.
+title: "[Format]: "
+labels: ["format-request", "enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [266 Supported Formats Reference](https://github.com/SahilMore06/Fluxora/blob/master/docs/supported-formats/README.md) first to verify the format pair is not already supported.
+  - type: input
+    id: input_format
+    attributes:
+      label: Input Format Extension
+      placeholder: "e.g. .cr2, .dng, .mkv, .odt, .heif"
+    validations:
+      required: true
+  - type: input
+    id: output_format
+    attributes:
+      label: Desired Output Format Extension
+      placeholder: "e.g. .jpg, .png, .pdf, .mp4"
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Primary Platform
+      options:
+        - macOS
+        - Windows
+        - Android
+        - Web App / iOS PWA
+        - All Platforms
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Use Case & Context
+      placeholder: "Where do these files come from (camera, CAD tool, office suite, audio recorder)?"
+    validations:
+      required: true

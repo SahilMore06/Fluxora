@@ -1,0 +1,46 @@
+name: Platform Compatibility Issue
+description: Report OS-specific issues (Finder/Explorer Drag Wheel, multi-monitor, HiDPI scaling, share sheet, or browser PWA behavior).
+title: "[Platform]: "
+labels: ["compatibility", "triage"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Windows 11 (x64)
+        - Windows 10 (x64)
+        - Android
+        - iOS / iPadOS (Safari PWA)
+        - Desktop Browser
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Fluxora Version
+      placeholder: "e.g. v1.3.2"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Hardware, Display Scaling, or Browser Details
+      placeholder: "e.g. Dual monitors (150% + 100% DPI), Trackpad 3-finger drag, Safari 18"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Compatibility Issue Description & Reproduction Steps
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy_confirm
+    attributes:
+      label: Privacy Check
+      options:
+        - label: I confirm no private files or sensitive screenshots are included.
+          required: true

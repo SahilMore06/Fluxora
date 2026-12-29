@@ -1,0 +1,53 @@
+name: Installation Problem
+description: Report issues downloading, verifying, installing, or launching Fluxora.
+title: "[Install]: "
+labels: ["installation", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [Troubleshooting Handbook](https://github.com/SahilMore06/Fluxora/blob/master/docs/troubleshooting/README.md) first for macOS Gatekeeper, Windows SmartScreen, and Android APK install steps.
+  - type: dropdown
+    id: package
+    attributes:
+      label: Installer Package
+      options:
+        - Fluxora.dmg (macOS)
+        - Fluxora.app.zip (macOS)
+        - Fluxora-Setup-*-x64.exe (Windows)
+        - Fluxora-Windows-x64.zip (Windows Portable)
+        - Fluxora-Android-*.apk (Android)
+        - Safari PWA / Web App (fluxora.live/app)
+        - In-App Auto-Updater
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Release Version
+      placeholder: "e.g. v1.3.2"
+    validations:
+      required: true
+  - type: input
+    id: os_version
+    attributes:
+      label: Operating System & Architecture
+      placeholder: "e.g. macOS 15.2 M2, Windows 11 24H2 x64, Android 14"
+    validations:
+      required: true
+  - type: dropdown
+    id: sha_match
+    attributes:
+      label: Did SHA-256 Match SHA256SUMS.txt?
+      options:
+        - Yes
+        - No (mismatch)
+        - Not checked yet
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What Happened & Exact Error Message
+    validations:
+      required: true

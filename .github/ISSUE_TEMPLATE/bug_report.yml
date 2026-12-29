@@ -1,0 +1,72 @@
+name: Bug Report
+description: Report a crash, visual glitch, or unexpected behavior in Fluxora.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Privacy Notice:** Do **not** attach confidential, personal, legal, or financial files to public issues. Reproduce with a non-sensitive sample file whenever possible.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Operating System / Surface
+      options:
+        - macOS (Desktop App)
+        - Windows 10 / 11 (Desktop App)
+        - Android (APK)
+        - iPhone / iPad (Safari PWA)
+        - Desktop Web App (fluxora.live/app)
+        - CLI (macOS / Windows)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Fluxora Version
+      placeholder: "e.g. v1.3.2"
+    validations:
+      required: true
+  - type: input
+    id: os_version
+    attributes:
+      label: OS & Browser / Architecture Details
+      placeholder: "e.g. macOS 15.3 Apple Silicon, Windows 11 24H2 x64, Android 15"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly and concisely.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open Fluxora...
+        2. Drop or select...
+        3. Click...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+    validations:
+      required: true
+  - type: textarea
+    id: error_message
+    attributes:
+      label: Error Message or Logs (Sanitized)
+      description: Paste any visible error text. Remove personal file paths or names before submitting.
+      render: text
+  - type: checkboxes
+    id: privacy_confirm
+    attributes:
+      label: Privacy Check
+      options:
+        - label: I confirm this report contains no confidential files, secrets, or personal data.
+          required: true

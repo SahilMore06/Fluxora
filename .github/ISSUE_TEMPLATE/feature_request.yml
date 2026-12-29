@@ -1,0 +1,36 @@
+name: Feature Request
+description: Suggest a new tool, workflow improvement, or UI enhancement for Fluxora.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Target Surface
+      options:
+        - Desktop App (macOS & Windows)
+        - Drag Wheel (Finder / Explorer)
+        - CLI
+        - Android APK
+        - Web App & iOS PWA
+        - All Platforms
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What workflow problem are you trying to solve?
+      placeholder: "Describe the repetitive file task or friction you want Fluxora to simplify."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      placeholder: "Describe how the feature should work."
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Current Workaround (Optional)

@@ -1,0 +1,22 @@
+name: Documentation Correction
+description: Report a broken link, outdated version number, typo, or missing guide in Fluxora docs.
+title: "[Docs]: "
+labels: ["documentation"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Document Path or URL
+      placeholder: "e.g. README.md, docs/installation/windows.md, docs/cli/README.md"
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What needs to be corrected or clarified?
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggested Improvement (Optional)
