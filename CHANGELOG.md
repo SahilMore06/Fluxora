@@ -1,38 +1,23 @@
 # Changelog
 
-All notable end-user releases of **Fluxora™** for macOS are documented below. Download verified builds exclusively from [GitHub Releases](https://github.com/SahilMore06/Fluxora/releases/latest) or [fluxora.live](https://fluxora.live/).
+All notable official releases of **Fluxora™** are documented here. Download verified macOS and Windows binaries from [GitHub Releases](https://github.com/SahilMore06/Fluxora/releases/latest) or [fluxora.live](https://fluxora.live/).
 
 ## [1.2.0] - 2026-12-29
 
 ### Added
-- **Liquid Glass Workspace Redesign:** New responsive `Glass`, `Studio`, and `Compact` layouts with a translucent macOS vibrancy sidebar, live file inspector, interactive before/after split comparison with 2.5× loupe, pointer-responsive photo depth, and full keyboard navigation.
-- **Automatic In-App Update Notifications:** Installed copies of Fluxora check official GitHub Releases automatically (toggleable in **Settings → General → Software updates**), display release highlights in an update popup, download `Fluxora.dmg`, and verify SHA-256 checksums against `SHA256SUMS.txt` before opening the installer.
-- **Redesigned Liquid Glass DMG Installer:** Updated macOS Drag-to-Applications installer matching the `v1.2.0` interface.
-- **Compact `57 MB` macOS Package:** Over 85% smaller native macOS download with native system HEIC support and built-in PDF-to-Word text and image export.
-- **Local Engine Health Verification:** Live tool checks in **Settings → Engines** detect installed or broken optional Homebrew runtimes.
-
-### Changed
-- Streamlined first-launch setup to a single Privacy Policy & Terms review screen.
-- Updated `v1.2.0` interface screenshots, Drag Wheel showcase, and animated overview across GitHub and [fluxora.live](https://fluxora.live/).
+- **Windows 10 & Windows 11 (x64) Support:** Native Windows desktop app (`Fluxora-Setup-1.2.0-x64.exe` per-user installer + `Fluxora-Windows-x64.zip` portable package with `fluxora-cli.exe`), Windows Explorer Drag Wheel (no global keyboard hooks, OLE drop target), Windows 10/11 dark titlebar sync, System Tray popover & notifications, optional `"Convert with Fluxora"` Explorer right-click menu, and `Launch at login`.
+- **Liquid Glass Workspace Redesign:** Responsive `Glass`, `Studio`, and `Compact` layouts with live file inspector, interactive before/after split comparison with 2.5× loupe, pointer-responsive photo depth, and full keyboard navigation.
+- **Automatic Verified Update Notifications:** Installed users receive automatic update notifications when new releases publish on GitHub Releases, with one-click download, automatic SHA-256 verification against `SHA256SUMS.txt`, Skip / Remind Later controls, and an opt-out toggle in Settings.
+- **Compact Native Packaging:** Built-in PDF-to-Word export and streamlined runtime packaging across macOS (`57 MB` DMG) and Windows (`55 MB` Setup installer).
 
 ## [1.1.1] - 2026-11-14
 
-### Added
-- Branded macOS Drag-to-Applications `.dmg` installer with an `Applications` shortcut.
-
-### Changed
-- Rebranded application identity, packaging, and launch showcase to **Fluxora™ — Intelligent File Conversion & Productivity Suite**.
+- Rebranded official releases and website to **Fluxora™** (`fluxora.live`) with drag-to-Applications DMG installer.
 
 ## [1.1.0] - 2026-11-14
 
-### Added
-- First-launch Privacy Policy and Terms & Conditions review flow.
-- Force Touch trackpad haptic feedback and subtle macOS system sound cues.
-- Light and Dark themes meeting WCAG AA contrast with four accent presets (`Amber`, `Ocean`, `Emerald`, `Graphite`) and an animated menu-bar status popover.
+- Added Light and Dark WCAG AA themes, four accent presets, menu-bar status popover, and bundled offline legal consent flow.
 
 ## [1.0.0] - 2026-10-19
 
-### Added
-- Cursor-tracking Finder Drag Wheel (`Shift` Convert, `Command` Quick Tools, `Control` macOS Actions).
-- Offline desktop batch conversion window, History ledger, Settings persistence, and encoding options.
-- 266 local conversion pairs across 47 input formats, 39 output formats, and 9 categories, plus a macOS Finder Quick Action.
+- Initial release with 266 offline conversion pairs across 9 categories, batch conversion studio, Quick Tools, and radial Drag Wheel.
