@@ -107,7 +107,15 @@ Want to test Fluxora without installing anything? Open **[fluxora.live/app](http
 
 ### Desktop Conversion Studio & Batch Workflow
 
+<img src="docs/assets/fluxora_30s_demo.webp" alt="Fluxora v1.3.2 30-second walkthrough showing Drag Wheel, 36 Offline Tools, Mobile PWA, and verified local benchmarks" width="100%" />
+
+> **Verified Local Benchmarks (v1.3.2 · Zero Uploads):** 15 full-res PNGs → WebP (**-91.2%** in `2.12s`) · Smart ZIP Shrink (**-65.0%**, `29.3 MB → 10.3 MB` in `15.02s`) · Photo PDF Compress (**--0.1%** in `0.12s`) & Redact (`0.05s`). See **[Full Benchmarks](docs/benchmarks/README.md)**.
+
+<details>
+<summary><strong>Watch Batch Conversion Queue Animation</strong></summary>
+<br />
 <img src="docs/assets/fluxora_showcase.webp" alt="Fluxora desktop file conversion and batch workflow demonstration" width="100%" />
+</details>
 
 ### Light & Dark Workspace
 
