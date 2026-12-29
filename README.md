@@ -109,7 +109,7 @@ Want to test Fluxora without installing anything? Open **[fluxora.live/app](http
 
 <img src="docs/assets/fluxora_30s_demo.webp" alt="Fluxora v1.3.2 30-second walkthrough showing Drag Wheel, 36 Offline Tools, Mobile PWA, and verified local benchmarks" width="100%" />
 
-| **6-Page 300-DPI PDF Compress + Redact** | 6 pages (`2400x1600`, **34.7 MB**) | **298 KB** (**-99.2%**) | **0.44 s** compress · **0.06 s** redact |
+> **Verified Local Benchmarks (v1.3.2 · Zero Uploads):** 15 full-res PNGs → WebP (**-91.2%**, `36.6 MB → 3.2 MB` in `2.12s`) · Smart ZIP Shrink (**-65.0%**, `29.3 MB → 10.3 MB` in `15.02s`) · 6-Page 300-DPI PDF Compress (**-99.2%**, `34.7 MB → 298 KB` in `0.44s`) & Offline Redact (`0.06s`). See **[Full Benchmarks](docs/benchmarks/README.md)**.
 
 <details>
 <summary><strong>Watch Batch Conversion Queue Animation</strong></summary>
