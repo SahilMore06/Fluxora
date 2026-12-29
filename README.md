@@ -27,13 +27,13 @@ Process files locally across macOS, Windows, Android, and Web — zero cloud upl
 &nbsp;
 <a href="https://github.com/SahilMore06/Fluxora/releases/latest/download/Fluxora-Android-1.3.2.apk"><img src="docs/assets/buttons/download-android.svg" alt="Download for Android" height="52" /></a>
 
-<a href="https://fluxora.live/app"><img src="docs/assets/buttons/open-webapp.svg" alt="Open Web Application" height="50" /></a>
+<a href="https://fluxora.live/app"><img src="docs/assets/buttons/open-webapp.svg" alt="Open Web Application" height="48" /></a>
 &nbsp;
-<a href="docs/installation/ios-and-web.md"><img src="docs/assets/buttons/use-ios.svg" alt="Use on iPhone and iPad" height="50" /></a>
+<a href="docs/installation/ios-and-web.md"><img src="docs/assets/buttons/use-ios.svg" alt="Use on iPhone and iPad" height="48" /></a>
 &nbsp;
-<a href="https://github.com/SahilMore06/Fluxora/releases/latest"><img src="docs/assets/buttons/view-releases.svg" alt="View All Releases" height="50" /></a>
+<a href="https://github.com/SahilMore06/Fluxora/releases/latest"><img src="docs/assets/buttons/view-releases.svg" alt="View All Releases" height="48" /></a>
 &nbsp;
-<a href="https://fluxora.live/"><img src="docs/assets/buttons/visit-website.svg" alt="Visit Official Website" height="50" /></a>
+<a href="https://fluxora.live/"><img src="docs/assets/buttons/visit-website.svg" alt="Visit Official Website" height="48" /></a>
 
 <br /><br />
 
