@@ -141,3 +141,12 @@ You can also search this matrix interactively at **[https://fluxora.live/formats
 Need an input or output extension not listed above? Open a **[New File Format Request](https://github.com/SahilMore06/Fluxora/issues/new?template=format_request.yml)**.
 
 [Download Fluxora](https://github.com/SahilMore06/Fluxora#download) · [Open Web App](https://fluxora.live/app) · [CLI Documentation](../cli/README.md)
+
+## Popular Step-by-Step Workflow Guides
+
+- **Images:** [AVIF to JPG](../image-tools/avif-to-jpg.md) · [Batch iPhone HEIC to PDF](../image-tools/heic-to-pdf.md)
+- **Video:** [MKV to MP4](../video-tools/mkv-to-mp4.md) · [Shrink Video to Exact Target MB](../video-tools/reduce-video-to-target-mb.md)
+- **Audio:** [Lossless FLAC to MP3 & AAC](../audio-tools/flac-to-mp3.md)
+- **PDF Security & OCR:** [Permanent Offline PDF Redaction](../pdf-tools/redact-pdf-offline.md) · [Offline OCR Searchable PDF](../pdf-tools/ocr-scanned-pdf.md) · [Sign, Protect & Unlock PDF](../pdf-tools/sign-and-protect-pdf.md)
+- **Archives & Spreadsheets:** [Shrink 200 MB+ ZIP Archives](../archive-tools/reduce-zip-size.md) · [Excel XLSX to CSV & PDF](../document-tools/xlsx-to-csv-and-pdf.md)
+- **Automation & Setup:** [CLI Batch Automation Cookbook](../cli/batch-automation-recipes.md) · [macOS Gatekeeper & Windows SmartScreen Verification](../troubleshooting/windows-smartscreen-and-macos-gatekeeper.md)
